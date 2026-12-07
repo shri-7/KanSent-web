@@ -1,7 +1,607 @@
 text,label
-"ನಾನು ತುಂಬಾ ಸಂತೋಷವಾಗಿದ್ದೇನೆ",positive
-"ಇದೊಂದು ಅದ್ಭುತ ಚಿತ್ರ",positive
-"ನನಗೆ ಇದು ಇಷ್ಟವಿಲ್ಲ",negative
-"ಈ movie ತುಂಬಾ bad ಆಗಿದೆ",negative
-"ಸಾಮಾನ್ಯವಾಗಿದೆ",neutral
-"ಯಾವುದೇ ವಿಶೇಷವಿಲ್ಲ",neutral
+ನಾನು ತುಂಬಾ ಸಂತೋಷವಾಗಿದ್ದೇನೆ,positive
+ಇದೊಂದು ಅದ್ಭುತ ಚಿತ್ರ,positive
+ನನಗೆ ಇದು ಇಷ್ಟವಿಲ್ಲ,negative
+ಈ movie ತುಂಬಾ bad ಆಗಿದೆ,negative
+ಸಾಮಾನ್ಯವಾಗಿದೆ,neutral
+ಯಾವುದೇ ವಿಶೇಷವಿಲ್ಲ,neutral
+ಈ place ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ place ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ mobile ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ app best quality ಹೊಂದಿದೆ,positive
+ಈ ಗೇಮ್ ತುಂಬಾ slow ಮತ್ತು irritating ಆಗಿದೆ,negative
+"ಈ ಹಾಡು ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+"ಈ product ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ಸೇವೆ ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಟೀಮ್ ಸಂಪೂರ್ಣ waste of time,negative
+ಈ team ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ match just okay ಅನಿಸಿತು,neutral
+ಈ ಪುಸ್ತಕ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ movie ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಹಾಡು ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ನನ್ನ ಹೊಸ ಫೋನ್ ಸಂಪೂರ್ಣ waste of time,negative
+ಈ game ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ ಗೇಮ್ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ service ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ song ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ಊಟ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಈ ಊಟ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ವಿಡಿಯೋ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+"ಈ ಹಾಡು ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ ಕಾರ್ಯಕ್ರಮ ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ course ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ ಜಾಗ ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ ಹಾಡು ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಈ ಹಾಡು ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ ಕಾರ್ಯಕ್ರಮ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ product ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ ಅಪ್ಲಿಕೇಶನ್ ಪದೇ ಪದೇ crash ಆಗುತ್ತಿದೆ,negative
+ಈ offer ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಜಾಗ ಸಂಪೂರ್ಣ waste of time,negative
+"ಈ mobile ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ ಮಳೆ ಸಖತ್ ಆಗಿದೆ,positive
+"ಈ video awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ acting ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ ಸುದ್ದಿ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+"ಈ food ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+"ಈ ಗೇಮ್ ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ game ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ service ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಬಸ್ ಬರಲಿಲ್ಲ,negative
+ಈ course ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ ಜಾಗ worst experience ನೀಡಿತು,negative
+ಈ ಪುಸ್ತಕ ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ನಾಯಕನ ನಟನೆ worst experience ನೀಡಿತು,negative
+ಈ ಜಾಗ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಫೈಲ್ ಅನ್ನು ಕಳುಹಿಸಲಾಗಿದೆ,neutral
+ಈ team ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ ಹೋಟೆಲ್ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ ವಿಡಿಯೋ ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ ಕೋರ್ಸ್ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+"ಈ ಮಳೆ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ book amazing experience ನೀಡಿತು,positive
+ಈ ಫೋನ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ product ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ product ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+"ಬ್ಯಾಟರಿ ಬೇಗ ಖಾಲಿಯಾಗುತ್ತಿದೆ, ತುಂಬಾ ತೊಂದರೆ",negative
+ಈ game ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+"ಈ match ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ ಪ್ರಯಾಣ ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ product amazing experience ನೀಡಿತು,positive
+ಈ ಹಾಡು ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ app ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+"ಈ ಫೋನ್ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ offer best quality ಹೊಂದಿದೆ,positive
+ಬೆಲೆ ತುಂಬಾ ಜಾಸ್ತಿ ಇದೆ ಆದರೆ ಗುಣಮಟ್ಟ ಇಲ್ಲ,negative
+ಈ ಬಟ್ಟೆ worst experience ನೀಡಿತು,negative
+ಈ product ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ ನೆಟ್‌ವರ್ಕ್ ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ app ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ ವಿಡಿಯೋ ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಇಂದು ಮೋಡ ಕವಿದ ವಾತಾವರಣ ಇದೆ,neutral
+ಈ ಊಟ best quality ಹೊಂದಿದೆ,positive
+ನನ್ನ ಹೊಸ ಫೋನ್ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ song ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ food ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+"ಈ ಹೋಟೆಲ್ ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ ಪಂದ್ಯ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ acting ತುಂಬಾ boring ಆಗಿದೆ,negative
+"ಈ ಕಥೆ ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ movie ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+"ಈ ಸೇವೆ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ ಕೋರ್ಸ್ best quality ಹೊಂದಿದೆ,positive
+ಈ book ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+"ಈ mobile ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ app ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ ಹೋಟೆಲ್ worst experience ನೀಡಿತು,negative
+"ಈ ಹಾಡು ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ ಫೋನ್ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ ಹೋಟೆಲ್ ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ course ok ok ಆಗಿದೆ,neutral
+ಈ ಟ್ರಾಫಿಕ್ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಸೇವೆ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+"ಈ ಹೋಟೆಲ್ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ movie ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ ಫೋನ್ ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ ಆಫರ್ ಅದ್ಭುತವಾಗಿದೆ,positive
+"ಈ service ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ food ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ service ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+"ಈ course ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ನನ್ನ ಹೊಸ ಫೋನ್ amazing experience ನೀಡಿತು,positive
+ಈ app ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಈ product ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ app just okay ಅನಿಸಿತು,neutral
+ಈ ಟ್ರಾಫಿಕ್ ಸಂಪೂರ್ಣ waste of time,negative
+ಈ acting ಸಂಪೂರ್ಣ waste of time,negative
+ಈ song ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ song ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಈ ಅಪ್‌ಡೇಟ್ ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ movie ok ok ಆಗಿದೆ,neutral
+ಈ ಗೇಮ್ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ ಸೇವೆ ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ ಟೀಮ್ ಗೆದ್ದಿದ್ದು ತುಂಬಾ ಹೆಮ್ಮೆಯ ವಿಷಯ,positive
+ಈ ಪ್ರವಾಸ value for money ಆಗಿದೆ,positive
+ಈ ಪಂದ್ಯ ok ok ಆಗಿದೆ,neutral
+ಈ ಕೆಲಸ ತುಂಬಾ ಅಚ್ಚುಕಟ್ಟಾಗಿ ನಡೆದಿದೆ,positive
+ಈ ಗೇಮ್ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಈ ಕೋರ್ಸ್ ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ ವಿಡಿಯೋ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ food ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಸಿನಿಮಾ ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ app ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ song ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ ಜಾಗ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ ಊಟ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಮಕ್ಕಳಿಗೆ ಈ ಕಥೆ ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ ಪುಸ್ತಕ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+"ಈ ಡ್ರೆಸ್ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಸುದ್ದಿ ಕೇಳಿ ತುಂಬಾ ದುಃಖವಾಯಿತು,negative
+ಈ ಹೋಟೆಲ್ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ acting ಸಖತ್ ಆಗಿದೆ,positive
+"ಈ ಪ್ರಯಾಣ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಊಟ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ನನ್ನ ಹೊಸ ಫೋನ್ ಸಖತ್ ಆಗಿದೆ,positive
+ಈ app ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಇಂದು ನನಗೆ ತುಂಬಾ ಒಳ್ಳೆಯ ದಿನ,positive
+ಈ app ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಹೋಟೆಲ್ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ ಫೋನ್ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ಟೀಮ್ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+"ಈ ಟೀಮ್ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ song worst experience ನೀಡಿತು,negative
+ಈ ಬಟ್ಟೆ ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ ಗೇಮ್ ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ food ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ನನಗೆ ಇಂದು ತುಂಬಾ ಸುಸ್ತಾಗಿದೆ ಮತ್ತು ಬೇಜಾರಾಗಿದೆ,negative
+ಈ book ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ ಸೇವೆ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ video ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಕಸ್ಟಮರ್ ಕೇರ್ ರೆಸ್ಪಾನ್ಸ್ ತುಂಬಾ ಲೇಟ್ ಆಗಿದೆ,negative
+ಈ ಬಟ್ಟೆ ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ ಪ್ರಯಾಣ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ ಟ್ರಾಫಿಕ್ ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ವಿಡಿಯೋ ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ ಹಾಡು ok ok ಆಗಿದೆ,neutral
+"ಈ ಗೇಮ್ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ವಿಡಿಯೋ ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ product ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಪುಸ್ತಕ ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ಫೋನ್ worst experience ನೀಡಿತು,negative
+ಈ product ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ ಪ್ರಯಾಣ ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ಹೊಸ update ತುಂಬಾ fast ಆಗಿದೆ,positive
+ಈ ಜಾಗ ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ತುಂಬಾ ಧನ್ಯವಾದಗಳು,positive
+"ಈ movie ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ ಪುಸ್ತಕ ತುಂಬಾ slow ಮತ್ತು irritating ಆಗಿದೆ,negative
+ಈ ಫೋನ್ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಕೋರ್ಸ್ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ ಟೀಮ್ ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ book value for money ಆಗಿದೆ,positive
+ಈ movie ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ ಆಫರ್ ತುಂಬಾ boring ಆಗಿದೆ,negative
+"ಈ ಸೇವೆ ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ ಆಫರ್ ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ ಸುದ್ದಿ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಮುಂದಿನ ವಾರ ಪರೀಕ್ಷೆಗಳು ಪ್ರಾರಂಭವಾಗುತ್ತವೆ,neutral
+ಈ ಗೇಮ್ worst experience ನೀಡಿತು,negative
+ಬೆಳಗಿನ ಕಾಫಿ ತುಂಬಾ fresh feeling ಕೊಡುತ್ತೆ,positive
+ಈ ಟೀಮ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ offer ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ song ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಆಫರ್ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಊಟ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ video ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ ಫೋನ್ just okay ಅನಿಸಿತು,neutral
+"ಈ ಫೋನ್ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ app ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ app ok ok ಆಗಿದೆ,neutral
+ಈ product just okay ಅನಿಸಿತು,neutral
+ಈ service ok ok ಆಗಿದೆ,neutral
+ಈ ನೆಟ್‌ವರ್ಕ್ ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+"ಈ ಜಾಗ ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ product ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ place ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ service ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ song ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ ಕಾರ್ಯಕ್ರಮ ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+"ಈ ಊಟ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ mobile ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ ಡ್ರೆಸ್ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಈ ಸಿನಿಮಾ ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ place ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ match ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ ಡ್ರೆಸ್ ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಊಟ ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+"ಈ ಸಿನಿಮಾ ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+"ಈ app awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ ಗೇಮ್ ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ food ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ ಹಾಡು ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಮಳೆಯಿಂದಾಗಿ ಎಲ್ಲಾ ಕೆಲಸ ಹಾಳಾಯಿತು,negative
+"ಈ acting awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ app ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ food ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ ಫೋನ್ ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ book ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ book worst experience ನೀಡಿತು,negative
+ಈ ಆಫರ್ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ ಪುಸ್ತಕ ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ video ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ mobile ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+"ಈ mobile ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ಡ್ರೆಸ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ service ತುಂಬಾ boring ಆಗಿದೆ,negative
+"ಈ ಪುಸ್ತಕ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ video ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಕಥೆ ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ ವಿಡಿಯೋ ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ ಕಥೆ ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ ಪುಸ್ತಕ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+"ಈ ಕೋರ್ಸ್ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಇಂದಿನ ಹವಾಮಾನ ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+"ಈ acting ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಸಿನಿಮಾ worst experience ನೀಡಿತು,negative
+ಈ mobile quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ಊಟ ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ ಕೋರ್ಸ್ ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ mobile ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ course ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ product ಸಖತ್ ಆಗಿದೆ,positive
+ಈ acting ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ ಫೋನ್ ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ course ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ ಹಾಡು worst experience ನೀಡಿತು,negative
+ಈ ಪುಸ್ತಕ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ ಅಪ್‌ಡೇಟ್ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ place ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ ಪುಸ್ತಕ ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ video ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ match ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ ಕಥೆ ಎಂದಿನಂತೆ ಇದೆ,neutral
+"ನಾಯಕನ ನಟನೆ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ನಾಯಕನ ನಟನೆ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ನಾನು ಈಗ ಮನೆಗೆ ಹೋಗುತ್ತಿದ್ದೇನೆ,neutral
+ಈ food ತುಂಬಾ boring ಆಗಿದೆ,negative
+ನಾಯಕನ ನಟನೆ ಸಖತ್ ಆಗಿದೆ,positive
+ಈ match ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಇಂದಿನ ಹವಾಮಾನ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ಪುಸ್ತಕ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ mobile ok ok ಆಗಿದೆ,neutral
+ಈ video amazing experience ನೀಡಿತು,positive
+ಈ app ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ app ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+"ಈ ಕಾರ್ಯಕ್ರಮ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ಕೋರ್ಸ್ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ ಪ್ರವಾಸ ಸಖತ್ ಆಗಿದೆ,positive
+"ಈ team ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ service best quality ಹೊಂದಿದೆ,positive
+ಈ match ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ place ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ book ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ course ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ಈ ವಾತಾವರಣ amazing experience ನೀಡಿತು,positive
+"ಈ ಸಿನಿಮಾ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ food ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ video ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ place ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಇಂದಿನ ಹವಾಮಾನ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ ಸೇವೆ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ place ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ವಾತಾವರಣ ಅದ್ಭುತವಾಗಿದೆ,positive
+ನಾಯಕನ ನಟನೆ ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+"ಈ ಸೇವೆ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ಡ್ರೆಸ್ ಸಖತ್ ಆಗಿದೆ,positive
+ಈ ಪ್ರಯಾಣ ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ service ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಗೇಮ್ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ಫೋನ್ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ offer ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ food ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ ಫೋನ್ value for money ಆಗಿದೆ,positive
+ಈ ಸಿನಿಮಾ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ product ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ ಫೋನ್ amazing experience ನೀಡಿತು,positive
+ಈ product quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ song ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ product ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಫೋನ್ ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ ಸಿನಿಮಾ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ video ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಕೋರ್ಸ್ ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ ಸಿನಿಮಾ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ ಹಾಡು ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ course best quality ಹೊಂದಿದೆ,positive
+ಈ service ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ place best quality ಹೊಂದಿದೆ,positive
+"ಈ movie ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ಜಾಗ just okay ಅನಿಸಿತು,neutral
+ಈ ಹೋಟೆಲ್ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ place ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ app amazing experience ನೀಡಿತು,positive
+ಈ ಜಾಗ ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+"ಈ ಹೋಟೆಲ್ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ ಪುಸ್ತಕ best quality ಹೊಂದಿದೆ,positive
+ಈ course ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+"ಈ movie ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಬಟ್ಟೆ ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ ಅಪ್‌ಡೇಟ್ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ video worst experience ನೀಡಿತು,negative
+"ಈ video ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+"ಈ place awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಹತ್ತು ಗಂಟೆಗೆ ಮೀಟಿಂಗ್ ಇದೆ,neutral
+ಈ food ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ app quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ಬಟ್ಟೆ best quality ಹೊಂದಿದೆ,positive
+ಈ ಸಿನಿಮಾ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+"ಈ ವಿಡಿಯೋ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಇಂದಿನ ಹವಾಮಾನ ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ ಪುಸ್ತಕ ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ service ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+"ಈ ಸುದ್ದಿ ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ video ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ song ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ಪುಸ್ತಕ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ acting ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಸಿನಿಮಾ quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ನೆಟ್‌ವರ್ಕ್ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ offer ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ಈ mobile ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ ಊಟ ಸಂಪೂರ್ಣ waste of time,negative
+ಈ place ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ match ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ ಗೇಮ್ ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ನೆಟ್‌ವರ್ಕ್ worst experience ನೀಡಿತು,negative
+ಈ place ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ book ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ ಸೇವೆ value for money ಆಗಿದೆ,positive
+ಈ offer worst experience ನೀಡಿತು,negative
+ಈ game ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ game ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ product value for money ಆಗಿದೆ,positive
+ಈ ಜಾಗ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಹೊಸ ಬದಲಾವಣೆ ಯಾರಿಗೂ ಅನುಕೂಲವಾಗಿಲ್ಲ,negative
+ಈ ಕಾರ್ಯಕ್ರಮ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಪ್ರಯಾಣ ಸಂಪೂರ್ಣ waste of time,negative
+ಈ food ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ ಊಟ ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ movie ಸಂಪೂರ್ಣ waste of time,negative
+ಈ team value for money ಆಗಿದೆ,positive
+ಈ ಸುದ್ದಿ ok ok ಆಗಿದೆ,neutral
+ಈ game ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ movie ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ನಾಯಕನ ನಟನೆ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ service ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+"ಈ ಅಪ್‌ಡೇಟ್ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ game ಸಂಪೂರ್ಣ waste of time,negative
+ಈ ಸಿನಿಮಾ ಸಖತ್ ಆಗಿದೆ,positive
+ನಾಯಕನ ನಟನೆ quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ service ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ ಸೇವೆ ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ video just okay ಅನಿಸಿತು,neutral
+"ಈ ಗೇಮ್ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+"ಈ ಅಪ್‌ಡೇಟ್ ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ movie worst experience ನೀಡಿತು,negative
+ಈ team ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ನನ್ನ ಹೊಸ ಫೋನ್ quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ಟ್ರಾಫಿಕ್ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ match ok ok ಆಗಿದೆ,neutral
+ಈ ಹಾಡು ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ ಬಟ್ಟೆ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+"ಈ ಹೋಟೆಲ್ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಡ್ರೆಸ್ ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ ಟೀಮ್ ತುಂಬಾ slow ಮತ್ತು irritating ಆಗಿದೆ,negative
+ಈ ಮಳೆ ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ ಸೇವೆ best quality ಹೊಂದಿದೆ,positive
+ನಾಯಕನ ನಟನೆ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಬಟ್ಟೆ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಹೋಟೆಲ್ ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ movie best quality ಹೊಂದಿದೆ,positive
+ನನ್ನ ಹೊಸ ಫೋನ್ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಹೋಟೆಲ್ amazing experience ನೀಡಿತು,positive
+ಈ ಹೋಟೆಲ್ ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ offer ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ ಟೀಮ್ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ service ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ವಿಡಿಯೋ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ವಿಡಿಯೋ amazing experience ನೀಡಿತು,positive
+ಈ ಡ್ರೆಸ್ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ game ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ book ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ game ಸಖತ್ ಆಗಿದೆ,positive
+ಈ ಬಟ್ಟೆ ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ product ನಿರೀಕ್ಷೆಗಿಂತ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ video ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ song ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ mobile ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ acting ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ app ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ mobile ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+"ಈ ಪಂದ್ಯ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ಆಫರ್ ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ಈ ಪ್ರವಾಸ best quality ಹೊಂದಿದೆ,positive
+ಈ ಗೇಮ್ ಸಖತ್ ಆಗಿದೆ,positive
+ಈ ಜಾಗ ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ movie ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+"ಈ ಫೋನ್ ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ app ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ ಡ್ರೆಸ್ amazing experience ನೀಡಿತು,positive
+ಈ offer ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ movie ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ ವಿಡಿಯೋ ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ಪಂದ್ಯ ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ food ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ ಹಾಡು ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ ಪಂದ್ಯ ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ ಜಾಗ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಪುಸ್ತಕ ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ ಸಿನಿಮಾ ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ book ಸರಿ ಸುಮಾರಾಗಿದೆ,neutral
+ಈ ಫೋನ್ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಹೋಟೆಲ್ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ಊಟ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ course ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ವಾತಾವರಣ ಸಖತ್ ಆಗಿದೆ,positive
+ಇಂದು ಟ್ರಾಫಿಕ್ ತುಂಬಾ ಕಿರಿಕಿರಿ ಉಂಟುಮಾಡಿತು,negative
+ಈ ಕೋರ್ಸ್ ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ ಗೇಮ್ ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ ಗೇಮ್ ok ok ಆಗಿದೆ,neutral
+"ನಾಯಕನ ನಟನೆ awesome ಆಗಿದೆ, ಎಲ್ಲರೂ ನೋಡಬಹುದು",positive
+ಈ ಊಟ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಸೇವೆ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ movie ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ ಸೇವೆ ತುಂಬಾ boring ಆಗಿದೆ,negative
+ಈ ಜಾಗ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ ಊಟ ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ ಕೋರ್ಸ್ amazing experience ನೀಡಿತು,positive
+ಈ movie ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ ಸೇವೆ ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ app ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ನನ್ನ ಸ್ನೇಹಿತನ ಮಾತು ನನಗೆ ಧೈರ್ಯ ನೀಡಿತು,positive
+ಈ ಹೋಟೆಲ್ ಸಂಪೂರ್ಣ waste of time,negative
+ಅಂಗಡಿ ಇಂದು ಸಂಜೆ ಏಳು ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ,neutral
+ಈ service quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ಕಾರ್ಯಕ್ರಮ just okay ಅನಿಸಿತು,neutral
+ಈ service amazing experience ನೀಡಿತು,positive
+ಈ place ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ acting ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+"ಈ place ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ team ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಸಿನಿಮಾ just okay ಅನಿಸಿತು,neutral
+ಈ ಬಟ್ಟೆ ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ಕೋರ್ಸ್ worst experience ನೀಡಿತು,negative
+ಈ game ok ok ಆಗಿದೆ,neutral
+"ಈ match ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ movie ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ ಗೇಮ್ ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ನಾಯಕನ ನಟನೆ ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ acting ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+"ಈ ಕಥೆ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ಊಟ ತುಂಬಾ slow ಮತ್ತು irritating ಆಗಿದೆ,negative
+ಈ video ತುಂಬಾ boring ಆಗಿದೆ,negative
+"ಈ video ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+"ಈ movie ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ ವಿಡಿಯೋ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ ಡ್ರೆಸ್ ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ ಸಿನಿಮಾ best quality ಹೊಂದಿದೆ,positive
+"ಈ app ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಹೋಟೆಲ್ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ ಕೋರ್ಸ್ ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ಈ ಡ್ರೆಸ್ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ ಮಳೆ value for money ಆಗಿದೆ,positive
+ಈ ಡ್ರೆಸ್ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ನಮ್ಮ ಊರಿನ ಹಬ್ಬ ತುಂಬಾ ಸಂಭ್ರಮದಿಂದ ನಡೆಯಿತು,positive
+ಅವರು ನಾಳೆ ಬೆಂಗಳೂರಿಗೆ ಪ್ರಯಾಣ ಬೆಳೆಸಲಿದ್ದಾರೆ,neutral
+ಈ ಹೋಟೆಲ್ ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ ಬಟ್ಟೆ ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ನಾಯಕನ ನಟನೆ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಪುಸ್ತಕ ಮೇಜಿನ ಮೇಲೆ ಇಡಲಾಗಿದೆ,neutral
+ಈ ಸೇವೆ amazing experience ನೀಡಿತು,positive
+"ಈ ಬಟ್ಟೆ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಹಾಡು ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+ಈ ಡ್ರೆಸ್ ನನಗೆ ಸ್ವಲ್ಪವೂ ಇಷ್ಟವಾಗಲಿಲ್ಲ,negative
+ಈ ಗೇಮ್ ಸಂಪೂರ್ಣ waste of time,negative
+ಈ ಸುದ್ದಿ ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ ಸಿನಿಮಾ ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ match ಸ್ವಲ್ಪ ಒಳ್ಳೆಯದು ಸ್ವಲ್ಪ ಸಾಧಾರಣ,neutral
+ಈ ಸಿನಿಮಾ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+"ಈ song ತುಂಬಾ ಚೆನ್ನಾಗಿಯೂ ಇಲ್ಲ, ಕೆಟ್ಟದಾಗಿಯೂ ಇಲ್ಲ",neutral
+ಈ movie ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ ಹಾಡು ಸಖತ್ ಆಗಿದೆ,positive
+ಈ ಫೋನ್ ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+"ಈ book ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಫೋನ್ ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ acting ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ಈ course ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+"ಈ course ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ game ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+"ಈ ಸುದ್ದಿ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಇಂದಿನ ಹವಾಮಾನ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಜಾಗ ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ ಹಾಡು ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ ಟೀಮ್ ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ ಕೋರ್ಸ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಕಾರ್ಯಕ್ರಮ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ book ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ offer value for money ಆಗಿದೆ,positive
+ಈ ಸೇವೆ ಮತ್ತೆ ಮತ್ತೆ ನೋಡಬೇಕು ಅನಿಸುತ್ತೆ,positive
+ಈ song ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ ಸಿನಿಮಾ ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ ಟ್ರಾಫಿಕ್ ತುಂಬಾ slow ಮತ್ತು irritating ಆಗಿದೆ,negative
+ಈ ಹೋಟೆಲ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ನನ್ನ ಹೊಸ ಫೋನ್ ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ಗೇಮ್ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ app ನಾರ್ಮಲ್ ಆಗಿದೆ,neutral
+ಈ game ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ ವಿಡಿಯೋ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಹಾಡು ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ಫೋನ್ best quality ಹೊಂದಿದೆ,positive
+ಈ ಟೀಮ್ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ course ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ ಕೋರ್ಸ್ ಎಂದಿನಂತೆ ಇದೆ,neutral
+ಈ ವಾತಾವರಣ ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ ಬಟ್ಟೆ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ಈ restaurant ನಲ್ಲಿ ಊಟ ತುಂಬಾ tasty ಆಗಿದೆ,positive
+ಈ offer quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ಹಾಡು ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ song quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ಸೇವೆ ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ offer ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+ತರಗತಿಗಳು ಎಂದಿನಂತೆ ನಡೆಯುತ್ತಿವೆ,neutral
+ಈ acting ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ರೈಲು ನಿಲ್ದಾಣ ಇಲ್ಲಿಂದ ಎರಡು ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ,neutral
+ಈ ವಿಡಿಯೋ just okay ಅನಿಸಿತು,neutral
+ಈ movie ನೋಡಿ ತಲೆನೋವು ಬಂತು,negative
+ಈ course quality ತುಂಬಾ poor ಆಗಿದೆ,negative
+ಈ ಕಥೆ just okay ಅನಿಸಿತು,neutral
+ಈ ಹಾಡು ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ video ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ ಪುಸ್ತಕ ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ ಕೋರ್ಸ್ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ ಹೋಟೆಲ್ ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ service ನಿಜಕ್ಕೂ super ಆಗಿದೆ,positive
+ಈ ವಿಡಿಯೋ ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ ಕೋರ್ಸ್ ok ok ಆಗಿದೆ,neutral
+ಈ mobile ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ place ತುಂಬಾ slow ಮತ್ತು irritating ಆಗಿದೆ,negative
+ಈ course worst experience ನೀಡಿತು,negative
+ಈ ಗೇಮ್ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಪ್ರವಾಸ ನನಗೆ ತುಂಬಾ ಇಷ್ಟವಾಯಿತು,positive
+"ಈ ಪುಸ್ತಕ ಸಾಮಾನ್ಯವಾಗಿದೆ, ಹೇಳಿಕೊಳ್ಳುವಂತದ್ದೇನಿಲ್ಲ",neutral
+ಈ ನೆಟ್‌ವರ್ಕ್ ತುಂಬಾ ಕಳಪೆ ಮಟ್ಟದಲ್ಲಿದೆ,negative
+ಈ ಕೋರ್ಸ್ ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ ಬಟ್ಟೆ amazing experience ನೀಡಿತು,positive
+ಈ acting worst experience ನೀಡಿತು,negative
+ಈ place value for money ಆಗಿದೆ,positive
+ಈ game amazing experience ನೀಡಿತು,positive
+ಈ mobile ಯಾರಿಗೂ recommend ಮಾಡುವುದಿಲ್ಲ,negative
+ಈ song ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ,positive
+ಈ ಸೇವೆ ಮಧ್ಯಮ ಮಟ್ಟದಲ್ಲಿದೆ,neutral
+ಈ ಟೀಮ್ ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ,positive
+ಈ mobile best quality ಹೊಂದಿದೆ,positive
+ಈ ಸೇವೆ ತುಂಬಾ ಖುಷಿ ಕೊಟ್ಟಿತು,positive
+ಈ course ಅದ್ಭುತವಾಗಿದೆ,positive
+"ಈ ಕಥೆ ಪರವಾಗಿಲ್ಲ, average ಆಗಿದೆ",neutral
+ಈ ಆಫರ್ ತುಂಬಾ neat ಮತ್ತು clean ಆಗಿದೆ,positive
+ನಾಯಕನ ನಟನೆ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸಿತು,negative
+"ಈ ಗೇಮ್ ಸರಿ ಇಲ್ಲ, ತುಂಬಾ problem ಇದೆ",negative
+ಈ ಹಾಡು ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ product ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
+ಈ ಬಟ್ಟೆ ತುಂಬಾ ಕೆಟ್ಟದಾಗಿದೆ,negative
+ಈ team ಮನಸ್ಸಿಗೆ ತುಂಬಾ ಹತ್ತಿರವಾಯಿತು,positive
+ಈ ಹಾಡು just okay ಅನಿಸಿತು,neutral
+ಈ ಫೋನ್ ತುಂಬಾ ಬೇಸರ ತರಿಸಿತು,negative
+ಈ game ಒಂದು ಬಾರಿ ನೋಡಬಹುದು ಅಷ್ಟೇ,neutral
+ಈ ಜಾಗ ಹಣ ವ್ಯರ್ಥ ಮಾಡಿದಂತಾಯಿತು,negative
+ಈ ಗೇಮ್ just okay ಅನಿಸಿತು,neutral
+ಈ service ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ವಿಡಿಯೋ ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ movie ನಿರೀಕ್ಷಿಸಿದಂತೆಯೇ ಇದೆ,neutral
+ಈ ಸಿನಿಮಾ ತುಂಬಾ ನಿರಾಸೆ ಮೂಡಿಸಿತು,negative
+ಈ ಅಪ್‌ಡೇಟ್ ಹೆಚ್ಚೇನೂ ಬದಲಾವಣೆ ಇಲ್ಲ,neutral
+ಈ ಗೇಮ್ best quality ಹೊಂದಿದೆ,positive
+ಈ ಊಟ ಅದ್ಭುತವಾಗಿದೆ,positive
+ಈ ಅಪ್‌ಡೇಟ್ ವಿಶೇಷವೇನೂ ಕಾಣಲಿಲ್ಲ,neutral
+ಈ ಹೋಟೆಲ್ ok ok ಆಗಿದೆ,neutral
+ಈ ಪುಸ್ತಕ ಬಗ್ಗೆ ನನಗೆ ಯಾವುದೇ ಅಭಿಪ್ರಾಯವಿಲ್ಲ,neutral
